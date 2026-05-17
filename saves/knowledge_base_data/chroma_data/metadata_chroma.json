@@ -1,0 +1,109 @@
+{
+  "databases": {
+    "kb_b3334d624989e3073d7487219ae440d8": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "embed_info": null,
+      "llm_info": null,
+      "metadata": {},
+      "created_at": "2025-10-23T07:24:52.179797Z"
+    },
+    "kb_6d4cc92dae95b3b9b26dadc891b27f99": {
+      "name": "湖北省博物馆多模态知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息，最重要的是还存储有图片信息。",
+      "kb_type": "chroma",
+      "embed_info": {
+        "name": "BAAI/bge-m3",
+        "dimension": 1024,
+        "base_url": "https://api.siliconflow.cn/v1/embeddings",
+        "api_key": "SILICONFLOW_API_KEY"
+      },
+      "llm_info": null,
+      "metadata": {
+        "storage": "DemoA"
+      },
+      "created_at": "2025-10-30T09:07:46.301316Z"
+    },
+    "kb_c9b02238b9d70234eb778b3338f5d9f5": {
+      "name": "北京博物馆",
+      "description": "",
+      "kb_type": "chroma",
+      "embed_info": {
+        "name": "Qwen/Qwen3-Embedding-0.6B",
+        "dimension": 1024,
+        "base_url": "https://api.siliconflow.cn/v1/embeddings",
+        "api_key": "SILICONFLOW_API_KEY"
+      },
+      "llm_info": null,
+      "metadata": {
+        "storage": "DemoA"
+      },
+      "created_at": "2026-05-09T15:34:02.172493Z"
+    }
+  },
+  "files": {
+    "file_ae376f": {
+      "database_id": "kb_b3334d624989e3073d7487219ae440d8",
+      "filename": "hubei_museum_artifacts_803a.json",
+      "path": "saves\\knowledge_base_data\\chroma_data\\kb_b3334d624989e3073d7487219ae440d8\\uploads\\hubei_museum_artifacts_803a.json",
+      "file_type": "json",
+      "status": "done",
+      "created_at": "2025-10-29T08:49:38.622038Z",
+      "file_id": "file_ae376f",
+      "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+    },
+    "file_98b1f7": {
+      "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+      "filename": "hubei_museum_artifacts_e3be.json",
+      "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_e3be.json",
+      "file_type": "json",
+      "status": "done",
+      "created_at": "2025-10-30T09:46:30.749243Z",
+      "file_id": "file_98b1f7",
+      "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+    },
+    "file_8dedc3": {
+      "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+      "filename": "hubei_museum_artifacts_e3be.json",
+      "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_e3be.json",
+      "file_type": "json",
+      "status": "done",
+      "created_at": "2025-10-30T09:46:31.308973Z",
+      "file_id": "file_8dedc3",
+      "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+    },
+    "file_fadf9a": {
+      "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+      "filename": "hubei_museum_qtq_9768.json",
+      "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_9768.json",
+      "file_type": "json",
+      "status": "done",
+      "created_at": "2025-11-10T03:27:59.482949Z",
+      "file_id": "file_fadf9a",
+      "content_hash": "dfeb5c7cee1dbc827a60654a28860c93b5785058c524299bb6dca01948155c84"
+    },
+    "file_1dfa65": {
+      "database_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+      "filename": "北京_bb4c.txt",
+      "path": "saves\\knowledge_base_data\\chroma_data\\kb_c9b02238b9d70234eb778b3338f5d9f5\\uploads\\北京_bb4c.txt",
+      "file_type": "txt",
+      "status": "done",
+      "created_at": "2026-05-09T15:35:25.438543Z",
+      "file_id": "file_1dfa65",
+      "content_hash": "25811e3b855a55d52d6390602653bfc0a381c609a72948f4e89ecba23e015671"
+    },
+    "file_70f98b": {
+      "database_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+      "filename": "extracted_local_data_6895_1a9f.txt",
+      "path": "saves\\knowledge_base_data\\chroma_data\\kb_c9b02238b9d70234eb778b3338f5d9f5\\uploads\\extracted_local_data_6895_1a9f.txt",
+      "file_type": "txt",
+      "status": "done",
+      "created_at": "2026-05-09T15:58:51.082386Z",
+      "file_id": "file_70f98b",
+      "content_hash": "eb40a703423195c982b7d09cce11137e5ebeb1a21fdba4b3e5c001829b38d9d8"
+    }
+  },
+  "kb_type": "chroma",
+  "updated_at": "2026-05-09T15:58:51.889253Z"
+}

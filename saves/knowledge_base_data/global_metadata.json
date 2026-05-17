@@ -1,0 +1,150 @@
+{
+  "databases": {
+    "kb_b3334d624989e3073d7487219ae440d8": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-23T07:24:52.181815Z",
+      "additional_params": {}
+    },
+    "kb_6ed676d34132b30723ebbe57be6b282b": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-23T07:37:49.877352Z",
+      "additional_params": {}
+    },
+    "kb_5746703de7921e6278db1059f295d34d": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-23T08:14:31.424542Z",
+      "additional_params": {}
+    },
+    "kb_55b922ab38e9f0b6391147f100411608": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-23T08:22:20.165178Z",
+      "additional_params": {}
+    },
+    "kb_0bd894eff26d325132de631d30a4864c": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-23T08:26:56.264419Z",
+      "additional_params": {}
+    },
+    "kb_33e8918d67b2152a8567088d9d04959e": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-23T08:44:09.594151Z",
+      "additional_params": {}
+    },
+    "kb_b9d372d6bd5e3ac964dc700dac3f4fdb": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-24T08:59:53.268591Z",
+      "additional_params": {}
+    },
+    "kb_263a83cd3b709bd390ba1e5e40faa938": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-24T09:05:39.793311Z",
+      "additional_params": {}
+    },
+    "kb_7524df806b2ce4dab841b8cbb92756a4": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-24T09:10:48.750976Z",
+      "additional_params": {}
+    },
+    "kb_c9f63b6a502bacd34675da6c079b76ae": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-24T09:39:15.909733Z",
+      "additional_params": {}
+    },
+    "kb_787ed7775f081eb743e07ee01d1f5b40": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-24T09:44:52.789759Z",
+      "additional_params": {}
+    },
+    "kb_8316162de60043a397d9b75887abe54a": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-24T09:48:23.294046Z",
+      "additional_params": {}
+    },
+    "kb_9b44ca5bad3399890ff355b3713419fe": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-24T09:51:07.050284Z",
+      "additional_params": {}
+    },
+    "kb_8fb72f433ad0c5663a15be58d772b054": {
+      "name": "湖北省博物馆文物知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息",
+      "kb_type": "chroma",
+      "created_at": "2025-10-25T09:37:45.466218Z",
+      "additional_params": {}
+    },
+    "kb_6d4cc92dae95b3b9b26dadc891b27f99": {
+      "name": "湖北省博物馆多模态知识库",
+      "description": "湖北省博物馆珍贵文物藏品知识库，包含玉器、青铜器、乐器等各类文物信息，最重要的是还存储有图片信息。",
+      "kb_type": "chroma",
+      "created_at": "2025-10-30T09:07:46.308313Z",
+      "additional_params": {
+        "llm_info": null,
+        "storage": "DemoA"
+      }
+    },
+    "kb_9f77f83a674ae5a92a39a09b46f8b0a0": {
+      "name": "湖北省博物馆图谱",
+      "description": "通过该工具可可精准调取湖北省博物馆馆藏文物的结构化数据，涵盖文物年代、材质、工艺、历史背景等核心信息，支持文物关联关系查询，为文物知识问答、历史研究及文化科普类需求提供权威数据支撑。",
+      "kb_type": "lightrag",
+      "created_at": "2025-10-31T07:59:03.091999Z",
+      "additional_params": {
+        "llm_info": {
+          "provider": "siliconflow",
+          "model_name": "moonshotai/Kimi-K2-Instruct-0905"
+        },
+        "language": "Chinese"
+      }
+    },
+    "kb_c9b02238b9d70234eb778b3338f5d9f5": {
+      "name": "北京博物馆",
+      "description": "",
+      "kb_type": "chroma",
+      "created_at": "2026-05-09T15:34:02.174495Z",
+      "additional_params": {
+        "llm_info": null,
+        "storage": "DemoA"
+      }
+    },
+    "kb_702f61237c1eaa45069f2df2736a50e1": {
+      "name": "景泰",
+      "description": "",
+      "kb_type": "lightrag",
+      "created_at": "2026-05-09T15:39:02.295638Z",
+      "additional_params": {
+        "llm_info": {
+          "provider": "deepseek",
+          "model_name": "deepseek-chat"
+        },
+        "language": "Chinese"
+      }
+    }
+  },
+  "updated_at": "2026-05-09T15:39:02.295638Z",
+  "version": "2.0"
+}

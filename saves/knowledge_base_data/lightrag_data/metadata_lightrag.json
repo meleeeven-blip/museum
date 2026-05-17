@@ -1,0 +1,66 @@
+{
+  "databases": {
+    "kb_9f77f83a674ae5a92a39a09b46f8b0a0": {
+      "name": "湖北省博物馆图谱",
+      "description": "通过该工具可可精准调取湖北省博物馆馆藏文物的结构化数据，涵盖文物年代、材质、工艺、历史背景等核心信息，支持文物关联关系查询，为文物知识问答、历史研究及文化科普类需求提供权威数据支撑。",
+      "kb_type": "lightrag",
+      "embed_info": {
+        "name": "BAAI/bge-m3",
+        "dimension": 1024,
+        "base_url": "https://api.siliconflow.cn/v1/embeddings",
+        "api_key": "SILICONFLOW_API_KEY"
+      },
+      "llm_info": {
+        "provider": "siliconflow",
+        "model_name": "moonshotai/Kimi-K2-Instruct-0905"
+      },
+      "metadata": {
+        "language": "Chinese"
+      },
+      "created_at": "2025-10-31T07:59:03.087942Z"
+    },
+    "kb_702f61237c1eaa45069f2df2736a50e1": {
+      "name": "景泰",
+      "description": "",
+      "kb_type": "lightrag",
+      "embed_info": {
+        "name": "Qwen/Qwen3-Embedding-0.6B",
+        "dimension": 1024,
+        "base_url": "https://api.siliconflow.cn/v1/embeddings",
+        "api_key": "SILICONFLOW_API_KEY"
+      },
+      "llm_info": {
+        "provider": "deepseek",
+        "model_name": "deepseek-chat"
+      },
+      "metadata": {
+        "language": "Chinese"
+      },
+      "created_at": "2026-05-09T15:39:02.292509Z"
+    }
+  },
+  "files": {
+    "file_55c003": {
+      "database_id": "kb_9f77f83a674ae5a92a39a09b46f8b0a0",
+      "filename": "extracted_local_data_6895.txt",
+      "path": "saves\\knowledge_base_data\\lightrag_data\\kb_9f77f83a674ae5a92a39a09b46f8b0a0\\uploads\\extracted_local_data_6895.txt",
+      "file_type": "txt",
+      "status": "done",
+      "created_at": "2025-11-01T02:10:12.038808Z",
+      "file_id": "file_55c003",
+      "content_hash": "ece079a60178ddec79993f1bd6cb7a2010287f6f177986c6c5274f69afeec05e"
+    },
+    "file_61adb9": {
+      "database_id": "kb_702f61237c1eaa45069f2df2736a50e1",
+      "filename": "北京_2d79.txt",
+      "path": "saves\\knowledge_base_data\\lightrag_data\\kb_702f61237c1eaa45069f2df2736a50e1\\uploads\\北京_2d79.txt",
+      "file_type": "txt",
+      "status": "done",
+      "created_at": "2026-05-09T15:39:21.248183Z",
+      "file_id": "file_61adb9",
+      "content_hash": "25811e3b855a55d52d6390602653bfc0a381c609a72948f4e89ecba23e015671"
+    }
+  },
+  "kb_type": "lightrag",
+  "updated_at": "2026-05-09T15:40:00.955670Z"
+}

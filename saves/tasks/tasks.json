@@ -1,0 +1,753 @@
+{
+  "tasks": [
+    {
+      "id": "ab9037bebc1a4128b45c780523c575d1",
+      "name": "知识库文档处理(kb_b3334d624989e3073d7487219ae440d8)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-10-29T07:47:25.187126Z",
+      "updated_at": "2025-10-29T07:47:26.112104Z",
+      "started_at": "2025-10-29T07:47:25.207366Z",
+      "completed_at": "2025-10-29T07:47:26.112104Z",
+      "payload": {
+        "db_id": "kb_b3334d624989e3073d7487219ae440d8",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_b3334d624989e3073d7487219ae440d8\\uploads\\hubei_museum_artifacts_a3cd.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_b3334d624989e3073d7487219ae440d8",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_b3334d624989e3073d7487219ae440d8",
+            "filename": "hubei_museum_artifacts_a3cd.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_b3334d624989e3073d7487219ae440d8\\uploads\\hubei_museum_artifacts_a3cd.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-10-29T07:47:25.289323Z",
+            "file_id": "file_13eaa0",
+            "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "142028faa59e4168b2cd07208f92a507",
+      "name": "知识库文档处理(kb_b3334d624989e3073d7487219ae440d8)",
+      "type": "knowledge_ingest",
+      "status": "failed",
+      "progress": 100.0,
+      "message": "任务执行失败",
+      "created_at": "2025-10-29T08:41:06.370722Z",
+      "updated_at": "2025-10-29T08:41:06.464234Z",
+      "started_at": "2025-10-29T08:41:06.380626Z",
+      "completed_at": "2025-10-29T08:41:06.464234Z",
+      "payload": {
+        "db_id": "kb_b3334d624989e3073d7487219ae440d8",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_b3334d624989e3073d7487219ae440d8\\uploads\\hubei_museum_artifacts_5714.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": null,
+      "error": "name 'Path' is not defined",
+      "cancel_requested": false
+    },
+    {
+      "id": "022a9e2caee148b49e6c72b154598f3f",
+      "name": "知识库文档处理(kb_b3334d624989e3073d7487219ae440d8)",
+      "type": "knowledge_ingest",
+      "status": "failed",
+      "progress": 100.0,
+      "message": "任务执行失败",
+      "created_at": "2025-10-29T08:46:23.643343Z",
+      "updated_at": "2025-10-29T08:46:23.850316Z",
+      "started_at": "2025-10-29T08:46:23.680797Z",
+      "completed_at": "2025-10-29T08:46:23.850316Z",
+      "payload": {
+        "db_id": "kb_b3334d624989e3073d7487219ae440d8",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_b3334d624989e3073d7487219ae440d8\\uploads\\hubei_museum_artifacts_4b9d.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": null,
+      "error": "name 'Path' is not defined",
+      "cancel_requested": false
+    },
+    {
+      "id": "3c987c6b020a46059d6e9179a53b3951",
+      "name": "知识库文档处理(kb_b3334d624989e3073d7487219ae440d8)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-10-29T08:49:34.597929Z",
+      "updated_at": "2025-10-29T08:49:39.290320Z",
+      "started_at": "2025-10-29T08:49:34.616973Z",
+      "completed_at": "2025-10-29T08:49:39.289175Z",
+      "payload": {
+        "db_id": "kb_b3334d624989e3073d7487219ae440d8",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_b3334d624989e3073d7487219ae440d8\\uploads\\hubei_museum_artifacts_803a.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_b3334d624989e3073d7487219ae440d8",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_b3334d624989e3073d7487219ae440d8",
+            "filename": "hubei_museum_artifacts_803a.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_b3334d624989e3073d7487219ae440d8\\uploads\\hubei_museum_artifacts_803a.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-10-29T08:49:38.622038Z",
+            "file_id": "file_ae376f",
+            "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "26504cd6b26547caaca9f0ee82d681fe",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "failed",
+      "progress": 100.0,
+      "message": "任务执行失败",
+      "created_at": "2025-10-30T09:08:17.319776Z",
+      "updated_at": "2025-10-30T09:08:22.819598Z",
+      "started_at": "2025-10-30T09:08:17.333210Z",
+      "completed_at": "2025-10-30T09:08:22.819598Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_5a7f.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": null,
+      "error": "Failed to get ChromaDB collection for kb_6d4cc92dae95b3b9b26dadc891b27f99",
+      "cancel_requested": false
+    },
+    {
+      "id": "248ae2ac6c9246a7888fddc191452f69",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-10-30T09:12:12.673348Z",
+      "updated_at": "2025-10-30T09:13:58.434402Z",
+      "started_at": "2025-10-30T09:12:12.703101Z",
+      "completed_at": "2025-10-30T09:13:58.420802Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_a49c.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+            "filename": "hubei_museum_artifacts_a49c.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_a49c.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-10-30T09:12:12.805041Z",
+            "file_id": "file_677a1b",
+            "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "690d8047c70643a0b7cd48ca63cd06a5",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-10-30T09:41:17.914695Z",
+      "updated_at": "2025-10-30T09:41:18.758145Z",
+      "started_at": "2025-10-30T09:41:17.938160Z",
+      "completed_at": "2025-10-30T09:41:18.758145Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_eef5.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+            "filename": "hubei_museum_artifacts_eef5.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_eef5.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-10-30T09:41:18.029181Z",
+            "file_id": "file_dc4ae2",
+            "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "1683abc0ab20450fb86b4a1eb9ba4faa",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-10-30T09:46:30.632542Z",
+      "updated_at": "2025-10-30T09:48:02.344540Z",
+      "started_at": "2025-10-30T09:46:30.654952Z",
+      "completed_at": "2025-10-30T09:48:02.344540Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_e3be.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+            "filename": "hubei_museum_artifacts_e3be.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_artifacts_e3be.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-10-30T09:46:30.749243Z",
+            "file_id": "file_98b1f7",
+            "content_hash": "742866cee06e820fe54b1c8c04d6f9f75338d5b4ade8306ceb9c7d0bd2511ac7"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "320fa5699531491c8d824974075cb211",
+      "name": "知识库文档处理(kb_9f77f83a674ae5a92a39a09b46f8b0a0)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-10-31T08:51:38.698396Z",
+      "updated_at": "2025-10-31T08:55:46.061375Z",
+      "started_at": "2025-10-31T08:51:38.738351Z",
+      "completed_at": "2025-10-31T08:55:46.061375Z",
+      "payload": {
+        "db_id": "kb_9f77f83a674ae5a92a39a09b46f8b0a0",
+        "items": [
+          "./saves\\knowledge_base_data\\lightrag_data\\kb_9f77f83a674ae5a92a39a09b46f8b0a0\\uploads\\extracted_local_data_d7ed.txt"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_9f77f83a674ae5a92a39a09b46f8b0a0",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_9f77f83a674ae5a92a39a09b46f8b0a0",
+            "filename": "extracted_local_data_d7ed.txt",
+            "path": "saves\\knowledge_base_data\\lightrag_data\\kb_9f77f83a674ae5a92a39a09b46f8b0a0\\uploads\\extracted_local_data_d7ed.txt",
+            "file_type": "txt",
+            "status": "done",
+            "created_at": "2025-10-31T08:51:38.906445Z",
+            "file_id": "file_3dc3ef",
+            "content_hash": "ece079a60178ddec79993f1bd6cb7a2010287f6f177986c6c5274f69afeec05e"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "f220e24177f44a4897f3ed6bd38fa847",
+      "name": "知识库文档处理(kb_9f77f83a674ae5a92a39a09b46f8b0a0)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-11-01T02:10:11.938852Z",
+      "updated_at": "2025-11-01T02:15:48.115045Z",
+      "started_at": "2025-11-01T02:10:11.958220Z",
+      "completed_at": "2025-11-01T02:15:48.115045Z",
+      "payload": {
+        "db_id": "kb_9f77f83a674ae5a92a39a09b46f8b0a0",
+        "items": [
+          "./saves\\knowledge_base_data\\lightrag_data\\kb_9f77f83a674ae5a92a39a09b46f8b0a0\\uploads\\extracted_local_data_6895.txt"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_9f77f83a674ae5a92a39a09b46f8b0a0",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_9f77f83a674ae5a92a39a09b46f8b0a0",
+            "filename": "extracted_local_data_6895.txt",
+            "path": "saves\\knowledge_base_data\\lightrag_data\\kb_9f77f83a674ae5a92a39a09b46f8b0a0\\uploads\\extracted_local_data_6895.txt",
+            "file_type": "txt",
+            "status": "done",
+            "created_at": "2025-11-01T02:10:12.038808Z",
+            "file_id": "file_55c003",
+            "content_hash": "ece079a60178ddec79993f1bd6cb7a2010287f6f177986c6c5274f69afeec05e"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "980808924d0d48f0ad0fd73432252bad",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-11-10T01:46:47.657395Z",
+      "updated_at": "2025-11-10T01:52:19.939271Z",
+      "started_at": "2025-11-10T01:46:47.691470Z",
+      "completed_at": "2025-11-10T01:52:19.939271Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_ee62.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+            "filename": "hubei_museum_qtq_ee62.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_ee62.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-11-10T01:46:53.485552Z",
+            "file_id": "file_8f2809",
+            "content_hash": "dfeb5c7cee1dbc827a60654a28860c93b5785058c524299bb6dca01948155c84"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "d868bff2217c4937a5716252991abd69",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-11-10T03:13:59.307554Z",
+      "updated_at": "2025-11-10T03:14:04.645060Z",
+      "started_at": "2025-11-10T03:13:59.346467Z",
+      "completed_at": "2025-11-10T03:14:04.645060Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_b3c3.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+            "filename": "hubei_museum_qtq_b3c3.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_b3c3.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-11-10T03:14:03.917171Z",
+            "file_id": "file_5a77d2",
+            "content_hash": "dfeb5c7cee1dbc827a60654a28860c93b5785058c524299bb6dca01948155c84"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "7add0da1191d4ed2963a36b3c6e6bb8b",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-11-10T03:20:28.538828Z",
+      "updated_at": "2025-11-10T03:20:33.514112Z",
+      "started_at": "2025-11-10T03:20:28.581087Z",
+      "completed_at": "2025-11-10T03:20:33.463500Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_2df5.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 1,
+        "items": [
+          {
+            "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+            "filename": "hubei_museum_qtq_2df5.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_2df5.json",
+            "file_type": "json",
+            "status": "failed",
+            "created_at": "2025-11-10T03:20:33.366971Z",
+            "file_id": "file_4839cd",
+            "content_hash": "dfeb5c7cee1dbc827a60654a28860c93b5785058c524299bb6dca01948155c84"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "06369665637948da8200f6d5a303afd4",
+      "name": "知识库文档处理(kb_6d4cc92dae95b3b9b26dadc891b27f99)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2025-11-10T03:27:59.244345Z",
+      "updated_at": "2025-11-10T03:32:40.783908Z",
+      "started_at": "2025-11-10T03:27:59.289443Z",
+      "completed_at": "2025-11-10T03:32:40.783908Z",
+      "payload": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_9768.json"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_6d4cc92dae95b3b9b26dadc891b27f99",
+            "filename": "hubei_museum_qtq_9768.json",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_6d4cc92dae95b3b9b26dadc891b27f99\\uploads\\hubei_museum_qtq_9768.json",
+            "file_type": "json",
+            "status": "done",
+            "created_at": "2025-11-10T03:27:59.482949Z",
+            "file_id": "file_fadf9a",
+            "content_hash": "dfeb5c7cee1dbc827a60654a28860c93b5785058c524299bb6dca01948155c84"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "399c869813844f81a52b3232809253c7",
+      "name": "知识库文档处理(kb_c9b02238b9d70234eb778b3338f5d9f5)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2026-05-09T15:35:25.399720Z",
+      "updated_at": "2026-05-09T15:35:26.483120Z",
+      "started_at": "2026-05-09T15:35:25.403158Z",
+      "completed_at": "2026-05-09T15:35:26.483120Z",
+      "payload": {
+        "db_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_c9b02238b9d70234eb778b3338f5d9f5\\uploads\\北京_bb4c.txt"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+            "filename": "北京_bb4c.txt",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_c9b02238b9d70234eb778b3338f5d9f5\\uploads\\北京_bb4c.txt",
+            "file_type": "txt",
+            "status": "done",
+            "created_at": "2026-05-09T15:35:25.438543Z",
+            "file_id": "file_1dfa65",
+            "content_hash": "25811e3b855a55d52d6390602653bfc0a381c609a72948f4e89ecba23e015671"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "02c414a8796e42d9837882e8ae60c828",
+      "name": "知识库文档处理(kb_702f61237c1eaa45069f2df2736a50e1)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2026-05-09T15:39:21.229306Z",
+      "updated_at": "2026-05-09T15:40:00.961724Z",
+      "started_at": "2026-05-09T15:39:21.232891Z",
+      "completed_at": "2026-05-09T15:40:00.961724Z",
+      "payload": {
+        "db_id": "kb_702f61237c1eaa45069f2df2736a50e1",
+        "items": [
+          "./saves\\knowledge_base_data\\lightrag_data\\kb_702f61237c1eaa45069f2df2736a50e1\\uploads\\北京_2d79.txt"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_702f61237c1eaa45069f2df2736a50e1",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_702f61237c1eaa45069f2df2736a50e1",
+            "filename": "北京_2d79.txt",
+            "path": "saves\\knowledge_base_data\\lightrag_data\\kb_702f61237c1eaa45069f2df2736a50e1\\uploads\\北京_2d79.txt",
+            "file_type": "txt",
+            "status": "done",
+            "created_at": "2026-05-09T15:39:21.248183Z",
+            "file_id": "file_61adb9",
+            "content_hash": "25811e3b855a55d52d6390602653bfc0a381c609a72948f4e89ecba23e015671"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    },
+    {
+      "id": "62f2ed7b9b2643bc8af79cd208b761c0",
+      "name": "知识库文档处理(kb_c9b02238b9d70234eb778b3338f5d9f5)",
+      "type": "knowledge_ingest",
+      "status": "success",
+      "progress": 100.0,
+      "message": "任务已完成",
+      "created_at": "2026-05-09T15:58:51.063064Z",
+      "updated_at": "2026-05-09T15:58:51.896735Z",
+      "started_at": "2026-05-09T15:58:51.066577Z",
+      "completed_at": "2026-05-09T15:58:51.896735Z",
+      "payload": {
+        "db_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+        "items": [
+          "./saves\\knowledge_base_data\\chroma_data\\kb_c9b02238b9d70234eb778b3338f5d9f5\\uploads\\extracted_local_data_6895_1a9f.txt"
+        ],
+        "params": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "enable_ocr": "disable",
+          "use_qa_split": false,
+          "qa_separator": "\n\n\n",
+          "content_type": "file"
+        },
+        "content_type": "file"
+      },
+      "result": {
+        "db_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+        "item_type": "文件",
+        "submitted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "database_id": "kb_c9b02238b9d70234eb778b3338f5d9f5",
+            "filename": "extracted_local_data_6895_1a9f.txt",
+            "path": "saves\\knowledge_base_data\\chroma_data\\kb_c9b02238b9d70234eb778b3338f5d9f5\\uploads\\extracted_local_data_6895_1a9f.txt",
+            "file_type": "txt",
+            "status": "done",
+            "created_at": "2026-05-09T15:58:51.082386Z",
+            "file_id": "file_70f98b",
+            "content_hash": "eb40a703423195c982b7d09cce11137e5ebeb1a21fdba4b3e5c001829b38d9d8"
+          }
+        ]
+      },
+      "error": null,
+      "cancel_requested": false
+    }
+  ],
+  "updated_at": "2026-05-10T16:34:42.824307Z"
+}
